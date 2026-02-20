@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es-PA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Forza Panamá | UPS, Reguladores y Energía Respaldo en Panamá</title>
+  <meta name="description" content="Forza Panamá: soluciones de respaldo eléctrico y protección. UPS, reguladores, protectores de voltaje, baterías y energía para hogar, oficina y negocio. Sitio en construcción; pronto catálogo y disponibilidad en Panamá." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://forza.com.pa/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:site_name" content="Forza Panamá" />
+  <meta property="og:title" content="Forza Panamá | UPS, Reguladores y Energía Respaldo en Panamá" />
+  <meta property="og:description" content="UPS, reguladores, protectores de voltaje, baterías y energía de respaldo. Sitio en construcción; pronto catálogo y disponibilidad en Panamá." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://forza.com.pa/" />
+  <meta property="og:image" content="https://cdn.forza.com.pa/forza.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://cdn.forza.com.pa/forza.webp" />
+
+  <!-- Performance -->
+  <link rel="preload" as="image" href="https://cdn.forza.com.pa/forza.webp" type="image/webp" />
+  <link rel="dns-prefetch" href="https://cdn.forza.com.pa" />
+  <link rel="preconnect" href="https://cdn.forza.com.pa" crossorigin />
+
+  <style>
+    :root{
+      --bg1:#0b0f1a;
+      --bg2:#101827;
+      --text:#e5e7eb;
+      --muted:#a1a1aa;
+      --line:rgba(255,255,255,.10);
+      --accent:#f59e0b; /* amber */
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background: radial-gradient(1200px 700px at 20% 10%, rgba(245,158,11,.22), transparent 55%),
+                  radial-gradient(900px 600px at 80% 30%, rgba(96,165,250,.14), transparent 55%),
+                  linear-gradient(135deg, var(--bg1), var(--bg2));
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .wrap{ width:min(980px, 100%); }
+    .card{
+      border:1px solid var(--line);
+      background: rgba(15,23,42,.72);
+      backdrop-filter: blur(10px);
+      border-radius:22px;
+      padding:28px;
+      box-shadow: 0 16px 60px rgba(0,0,0,.35);
+    }
+    header{
+      display:flex;
+      gap:18px;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+    .brand{
+      display:flex;
+      gap:14px;
+      align-items:center;
+      min-width:260px;
+    }
+    .logo{
+      width:56px;
+      height:56px;
+      border-radius:14px;
+      background: rgba(255,255,255,.06);
+      border:1px solid var(--line);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+    }
+    .logo img{
+      width:100%;
+      height:100%;
+      object-fit:contain;
+      padding:10px;
+    }
+    .brand h1{ margin:0; font-size:1.25rem; letter-spacing:.2px; }
+    .brand p{ margin:2px 0 0; color:var(--muted); font-size:.95rem; }
+
+    .pill{
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      padding:10px 14px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--muted);
+      font-size:.92rem;
+      white-space:nowrap;
+    }
+    .pill b{color:var(--text); font-weight:600}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1.4fr .9fr;
+      gap:22px;
+      margin-top:22px;
+    }
+    @media (max-width: 860px){ .grid{grid-template-columns:1fr} }
+
+    h2{ margin:0 0 10px; font-size:2rem; line-height:1.15; }
+    .lead{
+      margin:0 0 16px;
+      color:var(--muted);
+      font-size:1.03rem;
+      line-height:1.6;
+    }
+    .box{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius:18px;
+      padding:18px;
+    }
+    .box h3{ margin:0 0 10px; font-size:1.05rem; }
+    ul{ margin:0; padding-left:18px; color:var(--muted); line-height:1.7; }
+
+    .kws{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin:14px 0 0;
+    }
+    .tag{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:999px;
+      font-size:.9rem;
+    }
+    .cta{
+      margin-top:14px;
+      border-top:1px solid var(--line);
+      padding-top:14px;
+      color:var(--muted);
+      font-size:.95rem;
+    }
+    .cta a{ color:var(--accent); text-decoration:none; }
+    .cta a:hover{ text-decoration:underline; }
+
+    footer{
+      margin-top:16px;
+      color:rgba(229,231,235,.55);
+      font-size:.86rem;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:space-between;
+    }
+    .sr-only{
+      position:absolute; width:1px;height:1px;
+      padding:0;margin:-1px; overflow:hidden;
+      clip:rect(0,0,0,0); white-space:nowrap; border:0;
+    }
+  </style>
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Forza Panamá",
+    "url": "https://forza.com.pa/",
+    "logo": "https://cdn.forza.com.pa/forza.webp",
+    "description": "Soluciones de respaldo eléctrico y protección: UPS, reguladores, protectores de voltaje y baterías en Panamá. Próximamente catálogo.",
+    "sameAs": []
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Forza Panamá",
+    "url": "https://forza.com.pa/",
+    "inLanguage": "es-PA"
+  }
+  </script>
+</head>
+
+<body>
+  <main class="wrap">
+    <section class="card" aria-label="Forza Panamá - Sitio en construcción">
+      <header>
+        <div class="brand">
+          <div class="logo" aria-hidden="true">
+            <img src="https://cdn.forza.com.pa/forza.webp" alt="" width="56" height="56" loading="eager" decoding="async">
+          </div>
+          <div>
+            <h1>Forza Panamá</h1>
+            <p>UPS • Reguladores • Protección eléctrica</p>
+          </div>
+        </div>
+
+        <div class="pill" role="status" aria-live="polite">
+          <span aria-hidden="true">⚡</span>
+          <span><b>Sitio en construcción</b> • Próximamente</span>
+        </div>
+      </header>
+
+      <div class="grid">
+        <div>
+          <h2>Respaldo eléctrico y protección para tus equipos</h2>
+          <p class="lead">
+            Estamos preparando el portal de <strong>Forza Panamá</strong> con catálogo, fichas técnicas y disponibilidad local.
+            Si buscas <strong>UPS en Panamá</strong>, <strong>reguladores</strong> o <strong>protectores de voltaje</strong> para PC, POS,
+            servidores, cámaras o routers, aquí encontrarás opciones claras y recomendadas.
+          </p>
+
+          <div class="box" aria-label="Qué encontrarás pronto">
+            <h3>¿Qué encontrarás aquí pronto?</h3>
+            <ul>
+              <li>UPS (line-interactive / standby) para hogar, oficina y negocio.</li>
+              <li>Reguladores y protectores de voltaje para equipos sensibles.</li>
+              <li>Guías de selección: VA/W, autonomía estimada y uso recomendado.</li>
+              <li>Fichas técnicas, compatibilidad y recomendaciones por escenario.</li>
+            </ul>
+
+            <div class="cta">
+              <strong>Tip útil:</strong> Forza suele medirse por <b>VA</b>. Pronto tendrás una guía rápida para elegir la capacidad correcta
+              según tu consumo real (W) y el tipo de equipo.
+            </div>
+          </div>
+
+          <div class="kws" aria-label="Búsquedas frecuentes">
+            <span class="tag">Forza Panamá</span>
+            <span class="tag">UPS Panamá</span>
+            <span class="tag">Reguladores Panamá</span>
+            <span class="tag">Protector de voltaje</span>
+            <span class="tag">Baterías UPS</span>
+            <span class="tag">Respaldo eléctrico</span>
+            <span class="tag">UPS para POS</span>
+            <span class="tag">UPS para cámaras</span>
+          </div>
+        </div>
+
+        <aside class="box" aria-label="Acerca de Forza Panamá">
+          <h3>Sobre Forza Panamá</h3>
+          <ul>
+            <li>Protección eléctrica para continuidad operativa.</li>
+            <li>Ideal para redes, CCTV, cajas registradoras y PCs.</li>
+            <li>Pronto: páginas por modelo con SEO + fichas completas.</li>
+          </ul>
+
+          <div class="cta">
+            <div><strong>Dominio:</strong> forza.com.pa</div>
+            <div><strong>CDN:</strong> cdn.forza.com.pa</div>
+            <div style="margin-top:10px;">
+              <span class="sr-only">Aviso:</span>
+              
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <footer>
+        <span>© <span id="y"></span> Forza Panamá</span>
+        <span>Landing temporal optimizada</span>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

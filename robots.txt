@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://forza.com.pa/sitemap.xml
